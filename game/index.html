@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lantern Rooms: Spot the Difference</title>
+<meta name="description" content="Four hand painted twin rooms, twelve differences in each. Click either picture, ring the hint bell, or study the details through the brass lens.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage" aria-label="Twin Lantern Rooms spot the difference game">
+  <header id="hud">
+    <div id="brand">
+      <h1>Twin Lantern Rooms</h1>
+      <p id="sceneName">1. The Clockmaker's Workshop</p>
+    </div>
+    <div id="counterBox" aria-live="polite">
+      <span id="foundCount">0 found</span>
+      <strong id="leftCount">11 left</strong>
+    </div>
+    <div id="timerBox">
+      <div id="timerRow"><span>Time</span><strong id="timerText">2:30</strong></div>
+      <div id="timerTrack"><div id="timerBar"></div></div>
+    </div>
+    <div id="scoreBox">
+      <span id="scoreText">Score 0</span>
+      <span id="streakText">Streak x0</span>
+      <span id="hintText">Hints 3</span>
+    </div>
+  </header>
+
+  <canvas id="game" width="1280" height="600" tabindex="0"
+    aria-label="Two nearly identical pictures. Click a difference in either picture, or move the ring with arrow keys and press Enter."></canvas>
+
+  <footer id="controls">
+    <nav id="sceneButtons" aria-label="Choose a scene">
+      <button type="button" data-scene="0" class="sceneBtn active">1 Workshop</button>
+      <button type="button" data-scene="1" class="sceneBtn">2 Fish Market</button>
+      <button type="button" data-scene="2" class="sceneBtn">3 Glasshouse</button>
+      <button type="button" data-scene="3" class="sceneBtn">4 Night Train</button>
+    </nav>
+    <div id="actionButtons">
+      <button type="button" id="hintBtn">Hint (H)</button>
+      <button type="button" id="lensBtn" aria-pressed="false">Lens (Z)</button>
+      <button type="button" id="pauseBtn">Pause (P)</button>
+      <button type="button" id="restartBtn">Restart (R)</button>
+      <button type="button" id="nextBtn" hidden>Next scene</button>
+    </div>
+    <p id="helpText">Click either picture. Arrows + Enter work too. Hold right mouse for the lens.</p>
+  </footer>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<noscript><p style="padding:16px">Twin Lantern Rooms needs JavaScript to paint its two pictures.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
